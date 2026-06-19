@@ -1,16 +1,41 @@
-# React + Vite
+# 🛡️ Cyberspace Portfolio | Agent Dossier v4.0.9
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An immersive, futuristic, cybersecurity-themed portfolio website showcasing professional operations, academic telemetry, and core weaponized technical skills. Engineered as a highly interactive digital command console built on cutting-edge web technologies.
 
-Currently, two official plugins are available:
+🌐 **Live Terminal Uplink:** [premnaren-portfolio.vercel.app](https://premnaren-portfolio.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ⚡ System Diagnostics & Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project is orchestrated using a lightweight, lightning-fast modern frontend stack optimized for smooth rendering and cryptographic animations.
 
-## Expanding the ESLint configuration
+* **Core Architecture:** React 19 (Strict Mode compliance)
+* **Build Optimization Engine:** Vite 8
+* **Visual Interface Layout:** Tailwind CSS v4.0 (incorporating structural dynamic theme overlays)
+* **Animation Telemetry Pipeline:** Framer Motion 12
+* **Cyberspace Rendering Core:** Three.js (WebGL procedural canvas mapping)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ⚙️ Core Matrix Modules
+
+The repository's structural payload is partitioned into dedicated, scannable modular nodes inside `src/components/`:
+
+* `CyberAI.jsx` - Main WebGL engine running a procedural 3D breathing particle processor matrix, linking interactive 2D data lines to active DOM text configurations.
+* `CyberAssistant.jsx` - Dynamic state monitor that acts as an automated security butler, modifying text streams via user scrolling or ambient idle cycles.
+* `SplashScreen.jsx` - Cinematic boot simulator executing string accumulations, verifying SHA-512 hashes, and bypassing virtual firewalls.
+* `Certifications.jsx` - Encrypted asset container requiring authorization loops to scramble and decrypt classification hashes.
+* `Projects.jsx` - Showcases **CryptPact**—an end-to-end symmetric/asymmetric encrypted storage application vault.
+
+---
+
+## 🛠️ Local Operational Deployment
+
+To spin up a local instance of this command terminal for inspection or modification, follow these directives:
+
+### 1. Ingest Codebase
+```bash
+git clone [https://github.com/premnaren/portfolio.git](https://github.com/premnaren/portfolio.git)
+cd portfolio
+
