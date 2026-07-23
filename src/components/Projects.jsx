@@ -16,7 +16,6 @@ const projects = [
     outcomes: 'Established a fully functional, zero-knowledge threat-proof communications module demonstrating cryptographic strength against man-in-the-middle attacks.',
     tags: ['HTML', 'JavaScript', 'Node.js', 'Express', 'MongoDB', 'WebSockets', 'JWT', 'RSA', 'AES'],
     image: '🔒',
-    github: 'https://github.com/premnaren/cryptpact',
     live: 'https://cryptpact.onrender.com/',
     color: 'border-primary/30',
   },
@@ -103,14 +102,6 @@ export default function Projects() {
 
                 {/* Action buttons */}
                 <div className="relative z-10 flex items-center gap-3 border-t border-dark-border/60 pt-4 font-mono text-xs">
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-grow py-2.5 bg-primary/10 border border-primary/30 hover:bg-primary/20 hover:border-primary/60 text-primary-light text-center rounded-xl transition-all duration-200 cursor-pointer flex items-center justify-center gap-2"
-                  >
-                    <span>&gt;_ SOURCE</span>
-                  </a>
                   <a
                     href={project.live}
                     target="_blank"
